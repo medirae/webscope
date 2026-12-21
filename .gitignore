@@ -1,0 +1,7 @@
+.idea
+.git
+.venv
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.archive/

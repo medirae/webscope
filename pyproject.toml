@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "webscope"
+version = "0.1.0"
+description = "Pre-crawl websites with katana and explore their structure"
+requires-python = ">=3.11"
+dependencies = ["sqlmodel>=0.0.51", "click>=8.1", "rich>=13", "rich-click>=1.8"]
+
+[project.optional-dependencies]
+tui = ["textual>=0.80"]
+
+[project.scripts]
+webscope = "src.cli:main"
